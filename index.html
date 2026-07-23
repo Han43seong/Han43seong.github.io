@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XR Toolsmith — Editor-first tools for XR developers</title>
+<meta name="description" content="Unity editor tools that remove friction from XR development. Test world-space XR UI without a headset. Unity 6 native.">
+<style>
+  :root { --bg:#0d1117; --panel:#161b22; --text:#e6edf3; --dim:#8b949e; --accent:#4f8ff7; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:'Segoe UI',system-ui,sans-serif; line-height:1.6; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 24px; }
+  header { padding:96px 0 64px; text-align:center; }
+  .logo { font-size:15px; letter-spacing:4px; color:var(--accent); text-transform:uppercase; font-weight:700; }
+  h1 { font-size:44px; font-weight:800; margin:16px 0 12px; }
+  .tag { font-size:20px; color:var(--dim); }
+  section { padding:40px 0; border-top:1px solid #21262d; }
+  h2 { font-size:14px; letter-spacing:3px; text-transform:uppercase; color:var(--accent); margin-bottom:20px; }
+  .card { background:var(--panel); border:1px solid #21262d; border-radius:12px; padding:28px; margin-bottom:16px; }
+  .card h3 { font-size:22px; margin-bottom:8px; }
+  .badge { display:inline-block; font-size:12px; padding:3px 10px; border-radius:20px; margin-left:10px; vertical-align:middle; }
+  .soon { background:#1f2d1f; color:#7ee787; border:1px solid #2ea04326; }
+  .dev { background:#2d2a1f; color:#e3b341; border:1px solid #e3b34126; }
+  .card p { color:var(--dim); }
+  ul { list-style:none; margin-top:12px; }
+  li { color:var(--dim); padding-left:20px; position:relative; margin-bottom:6px; }
+  li::before { content:"→"; position:absolute; left:0; color:var(--accent); }
+  footer { padding:48px 0 64px; border-top:1px solid #21262d; color:var(--dim); font-size:14px; text-align:center; }
+  a { color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="logo">XR Toolsmith</div>
+  <h1>Editor-first tools for<br>XR developers.</h1>
+  <p class="tag">Built by an XR simulator engineer who got tired of<br>putting on a headset to test a button.</p>
+</header>
+
+<div class="wrap">
+<section>
+  <h2>Products</h2>
+  <div class="card">
+    <h3>XR Mouse Sim <span class="badge soon">Coming&nbsp;Soon</span></h3>
+    <p>Test world-space XR UI in Play Mode with your mouse — no headset required.
+    Native XR Interaction Toolkit event chain, zero changes to your input assets, stripped from builds automatically.
+    Unity 6 native.</p>
+    <ul>
+      <li>Hover, click, scroll and drag world-space UI straight from the editor</li>
+      <li>Real Input System device injection — your own Select bindings fire unchanged</li>
+      <li>Auto-disabled the moment a headset is present</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>XR UI Pro <span class="badge dev">In&nbsp;Development</span></h3>
+    <p>The XR UI suite for Unity 6: curved &amp; spatial canvas with two-hand interaction,
+    XR keyboard, and one-click adapters for XRI, Hurricane VR, Auto Hand and VRIF.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Principles</h2>
+  <ul>
+    <li>Your assets stay yours — we never modify your scenes, prefabs or input actions</li>
+    <li>Native XRI pipelines, no input spoofing hacks</li>
+    <li>Unity 6 first, maintained for the long run</li>
+  </ul>
+</section>
+</div>
+
+<footer class="wrap">
+  <p>© 2026 XR Toolsmith · <a href="https://github.com/Han43seong">GitHub</a></p>
+</footer>
+</body>
+</html>
